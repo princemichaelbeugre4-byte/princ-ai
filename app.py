@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_KEY = "353b92f6d4f4790102bdad378f39419f"
+API_KEY = "API_KEY = st.secrets["OPENROUTER_API_KEY"]"
 
 st.set_page_config(page_title="PRINC-AI", page_icon="⚽")
 st.title("⚽ PRINC-AI - Prédiction Foot")
