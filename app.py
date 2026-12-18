@@ -9,7 +9,7 @@ st.write("Choisis 2 équipes, l'IA analyse et donne son pronostic !")
 
  
 equipes = [# PREMIER LEAGUE - Angleterre
-"Arsenal", "Man City", "Liverpool", "Chelsea", "Man United", "Tottenham", "Newcastle", "Aston Villa", "Brighton", "West Ham", "Brentford", "Fulham", "Crystal Palace", "Everton", "Nottingham Forest", "Wolves", "Bournemouth", "Leeds United", "Sunderland", "Burnley", "Hull City",LA LIGA - Espagne
+"Arsenal", "Man City", "Liverpool", "Chelsea", "Man United", "Tottenham", "Newcastle", "Aston Villa", "Brighton", "West Ham", "Brentford", "Fulham", "Crystal Palace", "Everton", "Nottingham Forest", "Wolves", "Bournemouth", "Leeds United", "Sunderland", "Burnley", "Hull City",#LA LIGA - Espagne
 "Real Madrid", "Barcelone", "Atletico Madrid", "Sevilla", "Real Sociedad", "Villarreal", "Real Betis", "Athletic Bilbao", "Valence", "Getafe", "Celta Vigo", "Osasuna", "Girona", "Rayo Vallecano", "Mallorca", "Alaves", "Las Palmas", "Leganes", "Espanyol", "Valladolid",
  # BUNDESLIGA - Allemagne
 "Bayern Munich", "Dortmund", "RB Leipzig", "Bayer Leverkusen", "Stuttgart", "Frankfurt", "Wolfsburg", "Monchengladbach", "Freiburg", "Hoffenheim", "Werder Breme", "Augsburg", "Union Berlin", "Mainz", "Bochum", "Heidenheim", "St Pauli", "Holstein Kiel",
