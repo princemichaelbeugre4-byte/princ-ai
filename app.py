@@ -15,9 +15,7 @@ equipes = [# PREMIER LEAGUE - Angleterre
 "Bayern Munich", "Dortmund", "RB Leipzig", "Bayer Leverkusen", "Stuttgart", "Frankfurt", "Wolfsburg", "Monchengladbach", "Freiburg", "Hoffenheim", "Werder Breme", "Augsburg", "Union Berlin", "Mainz", "Bochum", "Heidenheim", "St Pauli", "Holstein Kiel",
 # SERIE A - Italie
 "Inter Milan", "AC Milan", "Juventus", "Napoli", "AS Rome", "Lazio", "Atalanta", "Fiorentina", "Bologne", "Torino", "Udinese", "Genoa", "Cagliari", "Verone", "Parme", "Empoli", "Como", "Lecce", "Venise", "Monza",# LIGUE 1 + COUPE DE FRANCE - France
-"PSG", "Marseille", "Lyon", "Monaco", "Lille", "Rennes", "Nice", "Lens", "Toulouse", "Montpellier", "Nantes", "Reims", "Strasbourg", "Le Havre", "Angers", "Auxerre", "Brest", "Saint-Etienne", "Metz", "Lorient", "Paris FC", "Dunkerque", "Guingamp", "Annecy", "Red Star", "Troyes", "Caen", "Sochaux", "Bordeaux", "Le Mans"
-# EQUIPES NATIONALES - AFRIQUE
-"Côte d'Ivoire", "Sénégal", "Nigeria", "Ghana", "Cameroun", "Maroc", "Algérie", "Egypte", "Mali", "Burkina Faso", "Guinée", "RD Congo", "Congo", "Togo", "Bénin", "Angola", "Zambie", "Afrique du Sud", "Tunisie", "Kenya", "Ethiopie", "Gabon", "Cap-Vert", "Guinée Equatoriale", "Mozambique", "Namibie", "Tanzanie", "Zimbabwe",
+"PSG", "Marseille", "Lyon", "Monaco", "Lille", "Rennes", "Nice", "Lens", "Toulouse", "Montpellier", "Nantes", "Reims", "Strasbourg", "Le Havre", "Angers", "Auxerre", "Brest", "Saint-Etienne", "Metz", "Lorient", "Paris FC", "Dunkerque", "Guingamp", "Annecy", "Red Star", "Troyes", "Caen", "Sochaux", "Bordeaux", "Le Mans"]
 
 eq1 = st.selectbox("Equipe 1 (Domicile)", equipes, index=0)
 eq2 = st.selectbox("Equipe 2 (Extérieur)", equipes, index=1)
