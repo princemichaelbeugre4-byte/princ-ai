@@ -8,7 +8,7 @@ st.title("⚽ PRINC-AI - Prédiction Foot")
 st.write("Choisis 2 équipes, l'IA analyse et donne son pronostic !")
 
  
-# PREMIER LEAGUE - Angleterre
+EQUIPES = [# PREMIER LEAGUE - Angleterre
 "Arsenal", "Man City", "Liverpool", "Chelsea", "Man United", "Tottenham", "Newcastle", "Aston Villa", "Brighton", "West Ham", "Brentford", "Fulham", "Crystal Palace", "Everton", "Nottingham Forest", "Wolves", "Bournemouth", "Leeds United", "Sunderland", "Burnley", "Hull City",
 # LA LIGA - Espagne
 "Real Madrid", "Barcelone", "Atletico Madrid", "Sevilla", "Real Sociedad", "Villarreal", "Real Betis", "Athletic Bilbao", "Valence", "Getafe", "Celta Vigo", "Osasuna", "Girona", "Rayo Vallecano", "Mallorca", "Alaves", "Las Palmas", "Leganes", "Espanyol", "Valladolid",
@@ -21,12 +21,12 @@ st.write("Choisis 2 équipes, l'IA analyse et donne son pronostic !")
 # EQUIPES NATIONALES - AFRIQUE
 "Côte d'Ivoire", "Sénégal", "Nigeria", "Ghana", "Cameroun", "Maroc", "Algérie", "Egypte", "Mali", "Burkina Faso", "Guinée", "RD Congo", "Congo", "Togo", "Bénin", "Angola", "Zambie", "Afrique du Sud", "Tunisie", "Kenya", "Ethiopie", "Gabon", "Cap-Vert", "Guinée Equatoriale", "Mozambique", "Namibie", "Tanzanie", "Zimbabwe",
 # EQUIPES NATIONALES - MONDE
-"France", "Espagne", "Angleterre", "Allemagne", "Italie", "Portugal", "Belgique", "Pays-Bas", "Brésil", "Argentine", "Uruguay", "Colombie", "Mexique", "USA", "Japon", "Corée du Sud", "Croatie", "Suisse", "Danemark", "Suède", "Norvège", "Turquie", "Arabie Saoudite", "Qatar", "Australie", "Canada"
+"France", "Espagne", "Angleterre", "Allemagne", "Italie", "Portugal", "Belgique", "Pays-Bas", "Brésil", "Argentine", "Uruguay", "Colombie", "Mexique", "USA", "Japon", "Corée du Sud", "Croatie", "Suisse", "Danemark", "Suède", "Norvège", "Turquie", "Arabie Saoudite", "Qatar", "Australie", "Canada"]
 
 eq1 = st.selectbox("Equipe 1 (Domicile)", equipes, index=0)
 eq2 = st.selectbox("Equipe 2 (Extérieur)", equipes, index=1)
 prompt = f"""
-Analyse le match {equipe1} vs {equipe2}
+Analyser le match {eq1} vs {eq2}
 Tu dois aussi donner :
 - Over / Under : +2.5 buts ou -2.5 buts ? Donne le % pour +2.5 et -2.5
 - Over / Under : +1.5 buts ou -1.5 buts ? Donne le % pour +1.5 et -1.5
