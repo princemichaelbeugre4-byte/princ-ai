@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_KEY = 353b92f6d4f4790102bdad378f39419f
+API_KEY="353b92f6d4f4790102bdad378f39419f"
 
 HEADERS = {"x-apisports-key": API_KEY}
 
