@@ -18,9 +18,6 @@ equipes = [# PREMIER LEAGUE - Angleterre
 "PSG", "Marseille", "Lyon", "Monaco", "Lille", "Rennes", "Nice", "Lens", "Toulouse", "Montpellier", "Nantes", "Reims", "Strasbourg", "Le Havre", "Angers", "Auxerre", "Brest", "Saint-Etienne", "Metz", "Lorient", "Paris FC", "Dunkerque", "Guingamp", "Annecy", "Red Star", "Troyes", "Caen", "Sochaux", "Bordeaux", "Le Mans"
 # EQUIPES NATIONALES - AFRIQUE
 "Côte d'Ivoire", "Sénégal", "Nigeria", "Ghana", "Cameroun", "Maroc", "Algérie", "Egypte", "Mali", "Burkina Faso", "Guinée", "RD Congo", "Congo", "Togo", "Bénin", "Angola", "Zambie", "Afrique du Sud", "Tunisie", "Kenya", "Ethiopie", "Gabon", "Cap-Vert", "Guinée Equatoriale", "Mozambique", "Namibie", "Tanzanie", "Zimbabwe",
-EQUIPES = [# EQUIPES NATIONALES - MONDE
-"France", "Espagne", "Angleterre", "Allemagne", "Italie", "Portugal", "Belgique", "Pays-Bas", "Brésil", "Argentine", "Uruguay", "Colombie", "Mexique", "USA", "Japon", "Corée du Sud", "Croatie", "Suisse", "Danemark", "Suède", "Norvège", "Turquie", "Arabie Saoudite", "Qatar", "Australie", "Canada"
-]
 
 eq1 = st.selectbox("Equipe 1 (Domicile)", equipes, index=0)
 eq2 = st.selectbox("Equipe 2 (Extérieur)", equipes, index=1)
