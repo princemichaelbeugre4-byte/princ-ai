@@ -29,7 +29,7 @@ if st.button("🔮 ANALYSER AVEC PRINC-AI", use_container_width=True):
         st.warning("Choisis 2 équipes différentes !")
     else:
         with st.spinner("PRINC-AI analyse le match..."):
-            prompt =f"Tu es un analyste pro. Match: {eq1} (Domicile) vs {eq2} (Exterieur). Forme {eq1}: {forme1}, Forme {eq2}: {forme2}. Absents {eq1}: {absents1}, Absents {eq2}: {absents2}. Donne: % Victoire / Nul / Victoire total 100%, Score exact, Over +2.5 % et -2.5 %, Over +1.5 % et -1.5 %, Les deux marquent OUI ou NON + %, et 2 phrases d'explication avec la forme et les absents.""
+            prompt =f"Tu es un analyste pro. Match: {eq1} (Domicile) vs {eq2} (Exterieur). Forme {eq1}: {forme1}, Forme {eq2}: {forme2}. Absents {eq1}: {absents1}, Absents {eq2}: {absents2}. Donne: % Victoire / Nul / Victoire total 100%, Score exact, Over +2.5 % et -2.5 %, Over +1.5 % et -1.5 %, Les deux marquent OUI ou NON + %, et 2 phrases d'explication avec la forme et les absents."
             try:
                 r = requests.post(
                     "https://openrouter.ai/api/v1/chat/completions",
