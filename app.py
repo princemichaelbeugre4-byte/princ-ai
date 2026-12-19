@@ -19,14 +19,11 @@ equipes = [# PREMIER LEAGUE - Angleterre
 
 eq1 = st.selectbox("Equipe 1 (Domicile)", equipes, index=0)
 eq2 = st.selectbox("Equipe 2 (Extérieur)", equipes, index=1)
-prompt = f"""
-Analyser le match {eq1} vs {eq2}
-Tu dois aussi donner :
-- Over / Under : +2.5 buts ou -2.5 buts ? Donne le % pour +2.5 et -2.5
-- Over / Under : +1.5 buts ou -1.5 buts ? Donne le % pour +1.5 et -1.5
-- Les deux équipes vont marquer ? OUI ou NON + le %
-- Score exact le plus probable
-"""
+st.subheader("Infos pour une analyse plus fiable")
+forme1 = st.text_input("Forme Equipe 1 (ex: WWWWD)", value="WWWDW")
+forme2 = st.text_input("Forme Equipe 2 (ex: WLLDW)", value="WLWDW")
+absents1 = st.text_input("Absents Equipe 1", value="Aucun")
+absents2 = st.text_input("Absents Equipe 2", value="Aucun")
 if st.button("🔮 ANALYSER AVEC PRINC-AI", use_container_width=True):
     if eq1 == eq2:
         st.warning("Choisis 2 équipes différentes !")
@@ -35,7 +32,7 @@ if st.button("🔮 ANALYSER AVEC PRINC-AI", use_container_width=True):
             prompt = f"Tu es un expert foot. Donne une analyse courte et claire pour {eq1} vs {eq2}. Donne : 1) Forme récente, 2) Pourcentage Victoire {eq1} / Nul / Victoire {eq2} (total 100%), 3) Score exact le plus probable, 4) Ton pronostic final en 1 phrase. Sois précis."
             try:
                 r = requests.post(
-                    "https://openrouter.ai/api/v1/chat/completions",
+                    "Tu es un analyste pro. Match: {eq1} (Domicile) vs {eq2} (Exterieur). Forme {eq1}: {forme1}, Forme {eq2}: {forme2}. Absents {eq1}: {absents1}, Absents {eq2}: {absents2}. Donne: % Victoire / Nul / Victoire total 100%, Score exact, Over +2.5 % et -2.5 %, Over +1.5 % et -1.5 %, Les deux marquent OUI ou NON + %, et 2 phrases d'explication avec la forme et les absents. ",
                     headers={"Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"},
                     json={"model": "meta-llama/llama-3.1-8b-instruct", "messages": [{"role": "user", "content": prompt}]},
                     timeout=60
