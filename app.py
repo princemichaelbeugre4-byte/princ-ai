@@ -29,10 +29,10 @@ if st.button("🔮 ANALYSER AVEC PRINC-AI", use_container_width=True):
         st.warning("Choisis 2 équipes différentes !")
     else:
         with st.spinner("PRINC-AI analyse le match..."):
-            prompt = f"Tu es un expert foot. Donne une analyse courte et claire pour {eq1} vs {eq2}. Donne : 1) Forme récente, 2) Pourcentage Victoire {eq1} / Nul / Victoire {eq2} (total 100%), 3) Score exact le plus probable, 4) Ton pronostic final en 1 phrase. Sois précis."
+            prompt =f"Tu es un analyste pro. Match: {eq1} (Domicile) vs {eq2} (Exterieur). Forme {eq1}: {forme1}, Forme {eq2}: {forme2}. Absents {eq1}: {absents1}, Absents {eq2}: {absents2}. Donne: % Victoire / Nul / Victoire total 100%, Score exact, Over +2.5 % et -2.5 %, Over +1.5 % et -1.5 %, Les deux marquent OUI ou NON + %, et 2 phrases d'explication avec la forme et les absents.""
             try:
                 r = requests.post(
-                    "Tu es un analyste pro. Match: {eq1} (Domicile) vs {eq2} (Exterieur). Forme {eq1}: {forme1}, Forme {eq2}: {forme2}. Absents {eq1}: {absents1}, Absents {eq2}: {absents2}. Donne: % Victoire / Nul / Victoire total 100%, Score exact, Over +2.5 % et -2.5 %, Over +1.5 % et -1.5 %, Les deux marquent OUI ou NON + %, et 2 phrases d'explication avec la forme et les absents. ",
+                    "https://openrouter.ai/api/v1/chat/completions",
                     headers={"Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"},
                     json={"model": "meta-llama/llama-3.1-8b-instruct", "messages": [{"role": "user", "content": prompt}]},
                     timeout=60
